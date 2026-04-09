@@ -1,0 +1,275 @@
+/* Base & Resets */
+.angel-mentors-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #fff;
+}
+
+.am-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.text-center { text-align: center; }
+.bg-light { background-color: #f9f2f7; } /* Consistent light pink/gray background */
+
+/* Typography */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #880163;
+  margin-bottom: 30px;
+  line-height: 1.3;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* --- Banner --- */
+.am-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.breadcrumbs a { color: #880163; text-decoration: none;}
+.breadcrumbs a:hover { text-decoration: underline;}
+.breadcrumbs .divider { margin: 0 10px; color: #667e9f; }
+.breadcrumbs .current { color: #1b2336; }
+
+/* --- Hero Section --- */
+.split-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.split-image img.rounded-shadow {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+.relative-box {
+  position: relative;
+}
+
+.pattern-overlay {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  width: 120px;
+  opacity: 0.8;
+  z-index: -1;
+}
+
+.split-text p {
+  font-size: 18px;
+}
+
+/* --- Buttons Section --- */
+.am-action-buttons {
+  padding-top: 0;
+}
+
+.buttons-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #880163;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  box-shadow: 0 4px 15px rgba(136, 1, 99, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #BE9C06; /* Secondary gold color */
+  color: #fff;
+}
+
+.btn-secondary {
+  display: inline-block;
+  background-color: transparent;
+  color: #880163;
+  border: 2px solid #880163;
+  padding: 12px 30px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #880163;
+  color: #fff;
+}
+
+/* --- Cards Grid Section --- */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.am-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.am-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card-image {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1b2336;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.card-desc {
+  font-size: 15px;
+  color: #415674;
+  margin: 0;
+}
+
+/* --- Timeline Section --- */
+.timeline-wrapper {
+  width: 100%;
+  margin-top: 30px;
+}
+
+.timeline-img {
+  width: 100%;
+  height: auto;
+  max-width: 1024px;
+  object-fit: contain;
+}
+
+/* --- How to Join --- */
+.am-join-section {
+  padding: 80px 20px;
+}
+
+.join-text {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+/* --- Testimonials --- */
+.iframe-wrapper {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-top: 40px;
+}
+
+.iframe-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* --- Responsive Media Queries --- */
+@media (max-width: 991px) {
+  .split-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 575px) {
+  .banner-title {
+    font-size: 32px;
+  }
+  
+  .section-title {
+    font-size: 28px;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    text-align: center;
+  }
+}

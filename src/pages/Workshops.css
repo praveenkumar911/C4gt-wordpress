@@ -1,0 +1,238 @@
+/* Base & Resets */
+.workshops-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+.workshops-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Typography */
+.section-heading {
+  font-size: 36px;
+  font-weight: 700;
+  color: #880163;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #415674;
+}
+
+strong {
+  color: #1b2336;
+}
+
+/* --- Banner --- */
+.workshops-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.workshops-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.workshops-breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.workshops-breadcrumbs a { color: #880163; text-decoration: none; }
+.workshops-breadcrumbs .divider { margin: 0 10px; color: #667e9f; }
+.workshops-breadcrumbs .current { color: #1b2336; }
+
+/* --- Section Layouts (Grids) --- */
+.workshops-intro,
+.workshops-details,
+.workshops-highlight {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+/* Ensure images fit nicely within columns */
+.details-image img,
+.highlight-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+/* --- Image Gallery Slider --- */
+.intro-gallery {
+  width: 100%;
+}
+
+.slider-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 65%; /* Aspect ratio control */
+  background: #f4f4f4;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.slider-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.slider-image.active {
+  opacity: 1;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.slider-dots .dot {
+  width: 10px;
+  height: 10px;
+  background: rgba(255,255,255,0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.slider-dots .dot.active {
+  background: #880163;
+  width: 12px;
+  height: 12px;
+}
+
+/* --- Partners Carousel --- */
+.workshops-partners {
+  background-color: #F9F2F7; /* Light pink background */
+  overflow: hidden;
+}
+
+.partner-carousel-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Fade gradients for carousel edges */
+.partner-carousel-wrapper::before,
+.partner-carousel-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.partner-carousel-wrapper::before {
+  left: 0;
+  background: linear-gradient(to right, #F9F2F7 0%, rgba(249, 242, 247, 0) 100%);
+}
+
+.partner-carousel-wrapper::after {
+  right: 0;
+  background: linear-gradient(to left, #F9F2F7 0%, rgba(249, 242, 247, 0) 100%);
+}
+
+.partner-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  width: max-content;
+  animation: logo-scroll 20s linear infinite;
+}
+
+.partner-carousel-track:hover {
+  animation-play-state: paused; /* Pause on hover */
+}
+
+.partner-logo-slide {
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.partner-logo-slide img {
+  max-width: 100%;
+  max-height: 90px;
+  object-fit: contain;
+}
+
+@keyframes logo-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 25px)); }
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 991px) {
+  .workshops-intro,
+  .workshops-details,
+  .workshops-highlight {
+    grid-template-columns: 1fr; /* Stack columns vertically */
+    gap: 30px;
+  }
+
+  /* Reorder Highlight Section so Image comes first on mobile */
+  .workshops-highlight {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .highlight-image {
+    order: -1;
+  }
+
+  .workshops-title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 575px) {
+  .workshops-title {
+    font-size: 28px;
+  }
+
+  .section-heading {
+    font-size: 28px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}

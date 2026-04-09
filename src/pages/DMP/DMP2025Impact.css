@@ -1,0 +1,106 @@
+.impact-report-page {
+    font-family: 'Raleway', 'Nunito Sans', sans-serif;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+/* --- Banner Styling --- */
+.page-header-banner {
+    /* Using the exact image and background color from your HTML */
+    background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+    background-color: #eff7fb;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 180px;
+    padding: 90px 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.banner-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    text-align: left;
+}
+
+.banner-title {
+    color: #ffffff;
+    font-size: 44px;
+    line-height: 1.2;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+}
+
+.breadcrumbs {
+    color: #2a3342;
+    font-size: 18px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.8);
+    /* Added a slight background so it's readable over the image */
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 4px;
+}
+
+.breadcrumb-link {
+    color: #880163;
+    /* Brand color for links */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+    color: #1b2336;
+}
+
+.breadcrumbs .divider {
+    margin: 0 10px;
+    color: #667e9f;
+}
+
+.breadcrumbs .current {
+    color: #1b2336;
+}
+
+/* --- Iframe Container Styling --- */
+.report-content-section {
+    padding: 0 20px 80px 20px;
+}
+
+.iframe-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    background: #fcfcfc;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+    .banner-title {
+        font-size: 32px;
+    }
+
+    .breadcrumbs {
+        font-size: 14px;
+    }
+
+    .page-header-banner {
+        padding: 60px 20px;
+    }
+}
+
+@media (max-width: 575px) {
+    .page-header-banner {
+        padding: 40px 20px;
+    }
+
+    .banner-title {
+        font-size: 28px;
+    }
+}

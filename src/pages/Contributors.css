@@ -1,0 +1,282 @@
+/* Base & Resets */
+.contributors-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #fff;
+}
+
+.c-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.text-center { text-align: center; }
+.bg-light { background-color: #f9f2f7; border-radius: 16px; padding: 40px; margin-top: 40px; }
+
+/* Typography */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #880163;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #667e9f;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* --- Banner --- */
+.contributors-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.breadcrumbs a { color: #880163; text-decoration: none;}
+.breadcrumbs a:hover { text-decoration: underline;}
+.breadcrumbs .divider { margin: 0 10px; color: #667e9f; }
+.breadcrumbs .current { color: #1b2336; }
+
+/* --- Split Sections (Text & Image) --- */
+.split-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.split-section.reverse .split-text {
+  order: 2;
+}
+.split-section.reverse .split-image {
+  order: 1;
+}
+
+.split-image img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  display: block;
+}
+
+.split-image img.rounded-shadow {
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+/* --- Contribution Pathways --- */
+.pathways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.pathway-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.pathway-card:hover {
+  transform: translateY(-5px);
+}
+
+.pathway-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.pathway-card p {
+  margin: 0;
+  color: #1b2336;
+  font-weight: 500;
+}
+
+/* --- What You Gain Grids --- */
+.gains-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.gain-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gain-icon {
+  width: 60px;
+  height: 60px;
+  background-color: #880163;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.gain-icon svg {
+  width: 30px;
+  height: 30px;
+  fill: #ffffff;
+}
+
+.gain-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1b2336;
+  margin: 0;
+}
+
+/* --- How to Join --- */
+.how-to-join {
+  background-color: #ffffff;
+}
+
+.join-list {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  text-align: left;
+}
+
+.join-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #1b2336;
+  font-weight: 500;
+}
+
+.join-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #880163;
+  font-weight: 900;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-block;
+  background-color: #880163;
+  color: #fff;
+  padding: 15px 35px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  box-shadow: 0 4px 15px rgba(136, 1, 99, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #BE9C06;
+  color: #fff;
+}
+
+/* --- Testimonials --- */
+.testimonials-section {
+  background-color: #f9f2f7;
+  padding-bottom: 60px;
+}
+
+.iframe-wrapper {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.iframe-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* --- Responsive Media Queries --- */
+@media (max-width: 991px) {
+  .split-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  /* Reset order for mobile so images appear sequentially */
+  .split-section.reverse .split-text { order: 1; }
+  .split-section.reverse .split-image { order: 2; }
+
+  .pathways-grid,
+  .gains-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+  
+  .bg-light {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 575px) {
+  .banner-title { font-size: 32px; }
+  .section-title { font-size: 28px; }
+  
+  .join-list li { font-size: 15px; }
+}

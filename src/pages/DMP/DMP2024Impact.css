@@ -1,0 +1,306 @@
+.dmp2024-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  background-color: #ffffff;
+  color: #415674;
+}
+
+.dmp-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- Banner --- */
+.dmp-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  margin-bottom: 60px;
+}
+
+.dmp-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.dmp-breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.dmp-breadcrumbs a { color: #880163; text-decoration: none; }
+.dmp-breadcrumbs .divider { margin: 0 10px; color: #667e9f; }
+.dmp-breadcrumbs .current { color: #1b2336; }
+
+/* --- Intro & Video --- */
+.dmp-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+  height: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: none;
+}
+
+.dmp-intro-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* --- Projects Row (Replaces OwlCarousel) --- */
+.dmp-projects {
+  margin-bottom: 60px;
+}
+
+.projects-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 20px;
+  scrollbar-width: thin;
+}
+
+.project-card {
+  flex: 0 0 300px;
+  height: 350px;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #fff;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  border: 1px solid #eee;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+  padding: 30px 20px 20px;
+  color: #fff;
+}
+
+.project-overlay h3 {
+  font-size: 18px;
+  color: #BE9C06;
+  margin: 0 0 10px 0;
+}
+
+.project-overlay p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.view-all-btn-wrapper {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #880163;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background: #a10376;
+}
+
+/* --- Impact Metrics Grid --- */
+.dmp-metrics {
+  margin-bottom: 80px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+.metric-box {
+  background: #fafafa;
+  padding: 30px 20px;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+}
+
+.metric-value {
+  font-size: 48px;
+  color: #880163;
+  margin: 0 0 10px 0;
+  font-weight: 800;
+}
+
+.metric-label {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #1b2336;
+}
+
+/* --- Testimonials --- */
+.dmp-testimonials {
+  margin-bottom: 80px;
+  overflow: hidden;
+}
+
+.testimonial-scroller {
+  width: 100%;
+  overflow: hidden;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scroll-left 50s linear infinite;
+}
+
+.testimonial-track:hover {
+  animation-play-state: paused;
+}
+
+.testimonial-card-horizontal {
+  width: 600px;
+  display: flex;
+  align-items: center;
+  background: #F9F2F7;
+  padding: 30px;
+  border-radius: 16px;
+  gap: 20px;
+}
+
+.testimonial-image img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #880163;
+}
+
+.testimonial-content {
+  flex: 1;
+}
+
+.testimonial-text {
+  font-size: 15px;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.testimonial-name {
+  margin: 0;
+  color: #1b2336;
+  font-weight: 700;
+}
+
+.testimonial-title {
+  font-size: 12px;
+  color: #667e9f;
+}
+
+/* --- Partners Grid --- */
+.dmp-partners {
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.section-title {
+  color: #1b2336;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.track-title {
+  color: #880163;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 30px;
+  align-items: center;
+}
+
+.partner-logo img {
+  max-width: 100%;
+  max-height: 80px;
+  object-fit: contain;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.partner-logo img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* --- CTA --- */
+.dmp-cta {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+/* --- Animations & Media Queries --- */
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 10px)); }
+}
+
+@media (max-width: 991px) {
+  .dmp-intro { grid-template-columns: 1fr; }
+  .dmp-title { font-size: 36px; }
+  .testimonial-card-horizontal {
+    width: 400px;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575px) {
+  .dmp-title { font-size: 28px; }
+  .metric-value { font-size: 36px; }
+  .partner-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonial-card-horizontal { width: 300px; }
+}

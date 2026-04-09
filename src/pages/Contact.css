@@ -1,0 +1,225 @@
+/* Base & Resets */
+.contact-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #f9f2f7; /* Soft pink background for the page body to make form pop */
+  min-height: 80vh;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* --- Banner --- */
+.contact-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.breadcrumbs a { 
+  color: #880163; 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs a:hover { 
+  text-decoration: underline;
+  color: #1b2336;
+}
+
+.breadcrumbs .divider { 
+  margin: 0 10px; 
+  color: #667e9f; 
+}
+
+.breadcrumbs .current { 
+  color: #1b2336; 
+}
+
+/* --- Contact Grid --- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* --- Info Column --- */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #880163;
+  margin-bottom: 25px;
+  line-height: 1.3;
+}
+
+.intro-text {
+  font-size: 18px;
+  color: #415674;
+  margin-bottom: 20px;
+}
+
+/* Social Icons */
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.social-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.social-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: #880163;
+  transition: fill 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #880163;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(136, 1, 99, 0.2);
+}
+
+.social-icon:hover svg {
+  fill: #ffffff;
+}
+
+/* --- Form Column --- */
+.contact-form-wrapper {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+}
+
+.form-group {
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1b2336;
+  margin-bottom: 8px;
+}
+
+.required {
+  color: #e74c3c;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1px solid #e1e5eb;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #415674;
+  background-color: #fcfcfc;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #880163;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(136, 1, 99, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #880163;
+  color: #ffffff;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn-submit:hover {
+  background-color: #BE9C06; /* C4GT Secondary Gold */
+  box-shadow: 0 8px 20px rgba(190, 156, 6, 0.3);
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 991px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .contact-info {
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 575px) {
+  .contact-banner {
+    padding: 60px 20px;
+  }
+
+  .banner-title {
+    font-size: 36px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .contact-form-wrapper {
+    padding: 30px 20px;
+  }
+}

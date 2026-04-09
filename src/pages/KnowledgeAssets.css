@@ -1,0 +1,96 @@
+/* Base & Resets */
+.knowledge-assets-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #fff;
+  min-height: 70vh;
+}
+
+.ka-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* --- Banner Styling --- */
+.ka-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.breadcrumbs a { 
+  color: #880163; 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs a:hover { 
+  text-decoration: underline;
+  color: #1b2336;
+}
+
+.breadcrumbs .divider { 
+  margin: 0 10px; 
+  color: #667e9f; 
+}
+
+.breadcrumbs .current { 
+  color: #1b2336; 
+}
+
+/* --- Content Section --- */
+.ka-content {
+  min-height: 300px; /* Gives the page some body if content is empty */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state-message {
+  text-align: center;
+  padding: 40px;
+  background-color: #f9f9f9;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  color: #94a0b9;
+  width: 100%;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 575px) {
+  .ka-banner {
+    padding: 60px 20px;
+  }
+
+  .banner-title {
+    font-size: 36px;
+  }
+
+  .breadcrumbs {
+    font-size: 14px;
+  }
+}

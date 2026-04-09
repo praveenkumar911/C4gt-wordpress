@@ -1,0 +1,82 @@
+.partners-collective {
+  background-color: #f5f4fb;
+  text-align: center;
+}
+
+.collective-header {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.collective-desc {
+  font-size: 15px;
+  line-height: 1.85;
+  color: #4B5563;
+  max-width: 950px;
+  margin: 0 auto 56px;
+  text-align: left;
+}
+
+.collective-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.partner-group {
+  text-align: center;
+}
+
+.group-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.partner-logos-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  justify-content: center;
+  align-items: center;
+}
+
+.partner-logo-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.partner-logo-box img {
+  max-height: 60px;
+  max-width: 130px;
+  object-fit: contain;
+  filter: grayscale(20%);
+  transition: filter 0.2s;
+}
+
+.partner-logo-box img:hover {
+  filter: grayscale(0%);
+}
+
+.partner-fallback-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  padding: 8px 0;
+}
+
+@media (max-width: 768px) {
+  .collective-grid { grid-template-columns: 1fr; gap: 40px; }
+  .collective-desc { text-align: center; }
+}

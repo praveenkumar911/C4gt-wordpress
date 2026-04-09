@@ -1,0 +1,157 @@
+/* Base & Resets */
+.product-directory-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #fff;
+  width: 100%;
+}
+
+.pd-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- Banner Styling --- */
+.pd-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  min-height: 180px;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+}
+
+.breadcrumbs {
+  color: #2a3342;
+  font-size: 16px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.breadcrumbs a {
+  color: #880163;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs .divider {
+  margin: 0 10px;
+  color: #667e9f;
+}
+
+.breadcrumbs .current {
+  color: #1b2336;
+}
+
+/* --- Intro Section --- */
+.pd-intro {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.intro-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.intro-content p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #415674;
+}
+
+.cta-wrapper {
+  margin-top: 35px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #880163;
+  color: #ffffff;
+  padding: 15px 35px;
+  border-radius: 40px;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(136, 1, 99, 0.25);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #BE9C06; /* Theme secondary gold */
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(190, 156, 6, 0.3);
+}
+
+/* --- Iframe Section --- */
+.pd-iframe-section {
+  padding-bottom: 80px;
+}
+
+.iframe-wrapper {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  background: #fcfcfc;
+  border: 1px solid #eaeaea;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 991px) {
+  .banner-title {
+    font-size: 36px;
+  }
+  
+  .intro-content p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 575px) {
+  .pd-banner {
+    padding: 60px 20px;
+  }
+
+  .banner-title {
+    font-size: 32px;
+  }
+
+  .breadcrumbs {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .btn-primary {
+    font-size: 16px;
+    padding: 12px 25px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .iframe-wrapper {
+    border-radius: 8px;
+  }
+}

@@ -1,0 +1,168 @@
+/* Base & Resets */
+.events-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #fff;
+  min-height: 70vh;
+}
+
+.events-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* --- Banner Styling --- */
+.events-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.breadcrumbs a { 
+  color: #880163; 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs a:hover { 
+  text-decoration: underline;
+  color: #1b2336;
+}
+
+.breadcrumbs .divider { 
+  margin: 0 10px; 
+  color: #667e9f; 
+}
+
+.breadcrumbs .current { 
+  color: #1b2336; 
+}
+
+/* --- Content Section --- */
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  background-color: #f9f2f7; /* Very light pink matching the theme */
+  padding: 60px 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #880163;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.events-text-col p {
+  font-size: 18px;
+  margin-bottom: 35px;
+  color: #415674;
+}
+
+.events-image-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.events-logo {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.05));
+}
+
+/* --- Button --- */
+.btn-primary {
+  display: inline-block;
+  background-color: #880163;
+  color: #fff;
+  padding: 15px 45px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(136, 1, 99, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: #BE9C06; /* Secondary Gold Color */
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(190, 156, 6, 0.3);
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 991px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 50px 30px;
+  }
+  
+  .events-image-col {
+    order: -1; /* Moves the image to the top on mobile/tablet */
+    margin-bottom: 20px;
+  }
+
+  .events-logo {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 575px) {
+  .events-banner {
+    padding: 60px 20px;
+  }
+
+  .banner-title {
+    font-size: 36px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .events-grid {
+    padding: 40px 20px;
+  }
+
+  .events-text-col p {
+    font-size: 16px;
+  }
+
+  .btn-primary {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

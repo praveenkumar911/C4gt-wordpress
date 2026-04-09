@@ -1,0 +1,92 @@
+.partner-org-section {
+  padding: 60px 20px;
+  background-color: #F9F2F7;
+  /* Changed to the theme's light pink background */
+  font-family: inherit;
+  overflow: hidden;
+  /* Prevents the page from scrolling horizontally */
+}
+
+.partner-org-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.partner-org-header h2 {
+  text-transform: uppercase;
+  font-size: 24px;
+  font-weight: 700;
+  color: #880163;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.partner-carousel-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Updated gradients to match the new pink background (#F9F2F7) */
+.partner-carousel-wrapper::before,
+.partner-carousel-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.partner-carousel-wrapper::before {
+  left: 0;
+  background: linear-gradient(to right, #F9F2F7 0%, rgba(249, 242, 247, 0) 100%);
+}
+
+.partner-carousel-wrapper::after {
+  right: 0;
+  background: linear-gradient(to left, #F9F2F7 0%, rgba(249, 242, 247, 0) 100%);
+}
+
+.partner-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  width: max-content;
+  /* 25s controls the speed. Lower = faster, Higher = slower */
+  animation: infinite-scroll 25s linear infinite;
+}
+
+/* Pauses the scrolling when the user hovers over the logos */
+.partner-carousel-track:hover {
+  animation-play-state: paused;
+}
+
+.partner-logo-slide {
+  width: 190px;
+  /* Fixed width to match original design */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  /* Prevents logos from squishing together */
+}
+
+.image-wrapper img {
+  max-width: 100%;
+  max-height: 80px;
+  object-fit: contain;
+}
+
+/* Keyframes for seamless infinite scrolling */
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    /* Shifts exactly half the total width (one full set of logos + half the gap) */
+    transform: translateX(calc(-50% - 20px));
+  }
+}

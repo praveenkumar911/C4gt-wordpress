@@ -1,0 +1,277 @@
+/* Base & Resets */
+.dpgscore-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #fff;
+}
+
+.dpg-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.text-center { text-align: center; }
+.bg-light { background-color: #f9f2f7; }
+
+/* Typography */
+.sub-heading {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1b2336;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* --- Banner --- */
+.dpg-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.breadcrumbs a { color: #880163; text-decoration: none;}
+.breadcrumbs a:hover { text-decoration: underline;}
+.breadcrumbs .divider { margin: 0 10px; color: #667e9f; }
+.breadcrumbs .current { color: #1b2336; }
+
+/* --- Split Sections --- */
+.split-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+/* --- Top Section: Carousel & Download --- */
+.dpg-top-section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.slider-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  padding-bottom: 140%; /* Aspect ratio for portrait report cover */
+  background: #f4f4f4;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.slider-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.slider-image.active {
+  opacity: 1;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.slider-dots .dot {
+  width: 10px;
+  height: 10px;
+  background: rgba(255,255,255,0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.slider-dots .dot.active {
+  background: #880163;
+  width: 12px;
+  height: 12px;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #880163;
+  color: #fff;
+  padding: 15px 40px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  box-shadow: 0 4px 15px rgba(136, 1, 99, 0.3);
+  width: 100%;
+  max-width: 250px;
+  text-align: center;
+}
+
+.btn-primary:hover {
+  background-color: #BE9C06; /* Secondary gold color */
+  color: #fff;
+}
+
+/* --- Bottom Section: Video & Text --- */
+.dpg-bottom-section {
+  border-radius: 20px;
+  margin: 0 20px 60px 20px;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-link {
+  display: block;
+  width: 100%;
+  position: relative;
+}
+
+.video-thumbnail {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.video-wrapper:hover .video-thumbnail {
+  transform: scale(1.02);
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+
+.play-button svg {
+  width: 40px;
+  height: 40px;
+  fill: #fff;
+  margin-left: 5px; /* Visual center adjustment for play icon */
+}
+
+.video-wrapper:hover .play-button {
+  background: #880163;
+}
+
+.text-col p {
+  font-size: 18px;
+}
+
+/* --- Responsive Media Queries --- */
+@media (max-width: 991px) {
+  .split-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .slider-wrapper {
+    max-width: 350px;
+  }
+
+  .sub-heading {
+    margin-top: 20px;
+  }
+
+  .video-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .dpg-bottom-section {
+    margin: 0 0 40px 0;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .banner-title {
+    font-size: 32px;
+  }
+
+  .sub-heading {
+    font-size: 20px;
+  }
+
+  .btn-primary {
+    width: 100%;
+    max-width: none;
+  }
+
+  .text-col p {
+    font-size: 16px;
+  }
+  
+  .play-button {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .play-button svg {
+    width: 30px;
+    height: 30px;
+  }
+}

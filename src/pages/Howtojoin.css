@@ -1,0 +1,261 @@
+/* Base & Resets */
+.howtojoin-page {
+  font-family: 'Raleway', 'Nunito Sans', sans-serif;
+  color: #415674;
+  line-height: 1.7;
+  background-color: #fff;
+}
+
+.htj-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.text-center { text-align: center; }
+.mt-20 { margin-top: 20px; }
+.bg-light { background-color: #f9f2f7; } /* Light pink/gray background */
+
+/* Typography */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #880163;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+strong {
+  color: #1b2336;
+}
+
+/* --- Banner --- */
+.htj-banner {
+  background-image: url('http://codeforgoodtech.in/wp-content/uploads/2024/03/Group-1244830747-3.png');
+  background-color: #eff7fb;
+  background-size: cover;
+  background-position: center;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.banner-title {
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.breadcrumbs {
+  background: rgba(255, 255, 255, 0.9);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.breadcrumbs a { color: #880163; text-decoration: none;}
+.breadcrumbs a:hover { text-decoration: underline;}
+.breadcrumbs .divider { margin: 0 10px; color: #667e9f; }
+.breadcrumbs .current { color: #1b2336; }
+
+/* --- Intro CTA --- */
+.htj-intro {
+  padding-top: 80px;
+  padding-bottom: 40px;
+}
+
+.intro-cta-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #880163;
+  color: #fff;
+  padding: 15px 35px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  box-shadow: 0 4px 15px rgba(136, 1, 99, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #BE9C06; /* Secondary gold color */
+  color: #fff;
+}
+
+.intro-subtext {
+  font-size: 18px;
+  color: #667e9f;
+}
+
+/* --- Split Sections (Text & Image) --- */
+.htj-split-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.htj-split-section.reverse .split-text {
+  order: 2;
+}
+
+.htj-split-section.reverse .split-image {
+  order: 1;
+}
+
+.split-image img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  object-fit: cover;
+  display: block;
+}
+
+.split-image img.contain-img {
+  object-fit: contain;
+  box-shadow: none;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.highlight-box {
+  background-color: #f3f6f9;
+  border-left: 4px solid #880163;
+  padding: 20px;
+  border-radius: 4px 12px 12px 4px;
+}
+
+.highlight-box p {
+  margin: 0;
+}
+
+.note-text {
+  color: #880163;
+  font-size: 15px;
+}
+
+/* --- Benefits Grid --- */
+.htj-benefits {
+  padding: 80px 0;
+}
+
+.benefits-header {
+  margin-bottom: 50px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #667e9f;
+  font-weight: 600;
+}
+
+.benefits-grid {
+  display: grid;
+  gap: 30px;
+}
+
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+.benefit-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+}
+
+.icon-wrap {
+  width: 70px;
+  height: 70px;
+  background-color: #F9F2F7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.icon-wrap svg {
+  width: 32px;
+  height: 32px;
+  fill: #880163;
+}
+
+.benefit-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1b2336;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* --- Responsive Media Queries --- */
+@media (max-width: 991px) {
+  .htj-split-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  /* Reset order for mobile so images always appear below/above text consistently */
+  .htj-split-section.reverse .split-text {
+    order: 1;
+  }
+  .htj-split-section.reverse .split-image {
+    order: 2;
+  }
+
+  .benefits-grid.grid-4,
+  .benefits-grid.grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 575px) {
+  .banner-title {
+    font-size: 32px;
+  }
+  
+  .section-title {
+    font-size: 28px;
+  }
+
+  .benefits-grid.grid-4,
+  .benefits-grid.grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-large {
+    font-size: 16px;
+    padding: 12px 24px;
+  }
+  
+  .split-image img.contain-img {
+    max-width: 100%;
+  }
+}
